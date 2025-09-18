@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact — Oceanview Homes</title>
+    <meta name="description" content="Contact Oceanview Homes for luxury real estate consultation. Expert guidance for international buyers seeking premium properties worldwide.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1><a href="index.html">Oceanview Homes</a></h1>
+                </div>
+                <nav class="nav" role="navigation" aria-label="Main navigation">
+                    <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                    <ul class="nav-menu" id="nav-menu">
+                        <li><a href="index.html" class="nav-link">Home</a></li>
+                        <li><a href="about.html" class="nav-link">About</a></li>
+                        <li><a href="destinations.html" class="nav-link">Destinations</a></li>
+                        <li><a href="buyer-resources.html" class="nav-link">Buyer Resources</a></li>
+                        <li><a href="contact.html" class="nav-link" aria-current="page">Contact</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <section class="hero hero-simple">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>Let's Discuss Your Vision</h1>
+                    <p>Connect with our luxury property experts to explore exceptional opportunities in the world's most desirable destinations.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact-section reveal">
+            <div class="container">
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <h2>Get in Touch</h2>
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <h3>Email</h3>
+                                <a href="mailto:contact@oceanviewhomes.com">contact@oceanviewhomes.com</a>
+                            </div>
+                            
+                            <div class="contact-item">
+                                <h3>Office Hours</h3>
+                                <p>Monday - Friday: 8:00 AM - 7:00 PM CET</p>
+                                <p>Saturday: 9:00 AM - 5:00 PM CET</p>
+                                <p class="timezone-note">We accommodate clients across all time zones with flexible scheduling.</p>
+                            </div>
+
+                            <div class="consultation-cta">
+                                <button class="cta-button" onclick="scheduleConsultation()">Schedule a Private Consultation</button>
+                                <p class="cta-description">Book a confidential discussion about your luxury property objectives and preferences.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-container">
+                        <h2>Send Us a Message</h2>
+                        <form id="contact-form" class="contact-form">
+                            <div class="form-group">
+                                <label for="name">Full Name *</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="country">Country of Residence</label>
+                                <input type="text" id="country" name="country" placeholder="Optional">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message">Message *</label>
+                                <textarea id="message" name="message" rows="6" required placeholder="Tell us about your property interests, preferred destinations, and any specific requirements..."></textarea>
+                            </div>
+
+                            <button type="submit" class="form-submit-btn">Send Message</button>
+                        </form>
+                        <div class="form-fallback">
+                            <p><strong>Alternative:</strong> If your email client doesn't open automatically, you can reach us directly at <a href="mailto:contact@oceanviewhomes.com">contact@oceanviewhomes.com</a></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <nav class="footer-nav">
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="destinations.html">Destinations</a>
+                    <a href="buyer-resources.html">Buyer Resources</a>
+                    <a href="contact.html">Contact</a>
+                </nav>
+                <div class="footer-contact">
+                    <a href="mailto:contact@oceanviewhomes.com">contact@oceanviewhomes.com</a>
+                </div>
+                <div class="footer-copyright">
+                    <p>&copy; 2025 Oceanview Homes. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buyer Resources — Oceanview Homes</title>
+    <meta name="description" content="Essential resources for international luxury property buyers including legal checklists, financing guides, tax considerations, and expert insights.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1><a href="index.html">Oceanview Homes</a></h1>
+                </div>
+                <nav class="nav" role="navigation" aria-label="Main navigation">
+                    <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                    <ul class="nav-menu" id="nav-menu">
+                        <li><a href="index.html" class="nav-link">Home</a></li>
+                        <li><a href="about.html" class="nav-link">About</a></li>
+                        <li><a href="destinations.html" class="nav-link">Destinations</a></li>
+                        <li><a href="buyer-resources.html" class="nav-link" aria-current="page">Buyer Resources</a></li>
+                        <li><a href="contact.html" class="nav-link">Contact</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <section class="hero hero-simple">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>Essential Resources for International Buyers</h1>
+                    <p>Navigate luxury property acquisitions with confidence using our comprehensive guides and expert resources tailored for international clients.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="resources-section reveal">
+            <div class="container">
+                <div class="download-section">
+                    <h2>Buyer's Checklist</h2>
+                    <p>Download our comprehensive checklist covering all essential steps for international luxury property acquisition.</p>
+                    <button class="download-btn" onclick="downloadChecklist()" aria-describedby="checklist-description">
+                        <span>Download Oceanview Buyer Checklist</span>
+                    </button>
+                    <p id="checklist-description" class="download-note">A comprehensive guide covering legal, financial, and practical considerations for international buyers.</p>
+                </div>
+
+                <div class="faq-section">
+                    <h2>Frequently Asked Questions</h2>
+                    <div class="faq-container">
+                        <div class="faq-item">
+                            <button class="faq-question" aria-expanded="false" onclick="toggleFAQ(this)">
+                                <span>What are the essential steps to buying luxury property abroad?</span>
+                                <span class="faq-icon" aria-hidden="true">+</span>
+                            </button>
+                            <div class="faq-answer">
+                                <p>The process typically involves: 1) Initial consultation to define requirements, 2) Property selection and due diligence, 3) Legal structure optimization, 4) Financing arrangement (if applicable), 5) Formal offer and negotiation, 6) Legal documentation and contract signing, 7) Property inspection and completion, 8) Post-purchase services setup. Our team guides you through each step, ensuring compliance with local regulations and optimal tax efficiency.</p>
+                            </div>
+                        </div>
+
+                        <div class="faq-item">
+                            <button class="faq-question" aria-expanded="false" onclick="toggleFAQ(this)">
+                                <span>What financing options are available for international buyers?</span>
+                                <span class="faq-icon" aria-hidden="true">+</span>
+                            </button>
+                            <div class="faq-answer">
+                                <p>Financing options vary by destination and buyer profile. These include: international mortgages through global banks, local financing with higher deposit requirements, asset-based lending, and private banking solutions. We work with leading financial institutions to secure competitive terms. Typically, international buyers need 30-50% deposits, with rates varying by jurisdiction and property type.</p>
+                            </div>
+                        </div>
+
+                        <div class="faq-item">
+                            <button class="faq-question" aria-expanded="false" onclick="toggleFAQ(this)">
+                                <span>What are the key tax implications I should consider?</span>
+                                <span class="faq-icon" aria-hidden="true">+</span>
+                            </button>
+                            <div class="faq-answer">
+                                <p>Tax implications include: purchase taxes and stamp duties, annual property taxes, capital gains tax on sale, inheritance tax considerations, and potential income tax on rental income. Double taxation treaties may provide relief. Holding structures like companies or trusts may offer advantages depending on your circumstances. Professional tax advice specific to your situation and chosen destination is essential.</p>
+                            </div>
+                        </div>
+
+                        <div class="faq-item">
+                            <button class="faq-question" aria-expanded="false" onclick="toggleFAQ(this)">
+                                <span>How do you assist with ongoing property management?</span>
+                                <span class="faq-icon" aria-hidden="true">+</span>
+                            </button>
+                            <div class="faq-answer">
+                                <p>Our post-purchase services include: property maintenance and repairs coordination, rental management and guest services, utility management and bill payment, insurance claims assistance, tax compliance and reporting, renovation project management, and security monitoring. We maintain trusted local teams in each destination to provide responsive, professional service year-round.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="guidance-section reveal">
+                    <h2>Legal & Financial Guidance</h2>
+                    <div class="guidance-content">
+                        <div class="guidance-card">
+                            <h3>Legal Structure Optimization</h3>
+                            <p>Choosing the right ownership structure is crucial for tax efficiency and asset protection. Options include direct ownership, corporate structures, trust arrangements, and partnership models. Each has implications for taxation, inheritance, and ongoing compliance requirements.</p>
+                        </div>
+                        <div class="guidance-card">
+                            <h3>Due Diligence Process</h3>
+                            <p>Comprehensive property investigation includes title verification, planning permission status, structural surveys, environmental assessments, and market valuation. We coordinate with local experts to ensure complete transparency before commitment.</p>
+                        </div>
+                        <div class="guidance-card">
+                            <h3>Regulatory Compliance</h3>
+                            <p>Each destination has unique requirements for foreign ownership, residency implications, reporting obligations, and ongoing compliance. Our expertise ensures you meet all requirements while optimizing your position.</p>
+                        </div>
+                    </div>
+                    <div class="disclaimer">
+                        <p><em>This information is for general guidance only and does not constitute legal or tax advice.</em></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-section reveal">
+            <div class="container">
+                <div class="cta-content">
+                    <h2>Need Personalized Guidance?</h2>
+                    <p>Our experts are ready to provide tailored advice for your specific situation and objectives.</p>
+                    <a href="contact.html" class="cta-button">Consult with Our Experts</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <nav class="footer-nav">
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="destinations.html">Destinations</a>
+                    <a href="buyer-resources.html">Buyer Resources</a>
+                    <a href="contact.html">Contact</a>
+                </nav>
+                <div class="footer-contact">
+                    <a href="mailto:contact@oceanviewhomes.com">contact@oceanviewhomes.com</a>
+                </div>
+                <div class="footer-copyright">
+                    <p>&copy; 2025 Oceanview Homes. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
